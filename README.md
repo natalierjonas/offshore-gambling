@@ -1,4 +1,4 @@
-# offshore-gambling
+# Offshore Gambling Advertisements Are Taking Over Local Newspapers Around The World
 the incursion of offshore gambling into local news ecosystems, for Bellingcat. 
 
 ## dmt-flint-scrape
