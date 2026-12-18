@@ -15,4 +15,4 @@ Scraped from section, "gaming" on The Village Voice. Included HTML saves and raw
 
 ## 3. dmt-gambling-scrape
 
-Scraped keyword "gambling" from Detroit Metro Times. Not cleaned or sorted, just all mentions. The relevant links are more recent, and include the metadata and info on articles referenced in the article.
+Scraped keyword "gambling" from Detroit Metro Times. Not cleaned or sorted, just all mentions. 
