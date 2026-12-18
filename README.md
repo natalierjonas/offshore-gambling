@@ -12,3 +12,7 @@ Both "raw" and "clean" datasets are included.
 ## 2. village-voice-scrape
 
 Scraped from section, "gaming" on The Village Voice. Included HTML saves and raw dataset.
+
+## 3. dmt-gambling-scrape
+
+Scraped keyword "gambling" from Detroit Metro Times. Not cleaned or sorted, just all mentions. The relevant links are more recent, and include the metadata and info on articles referenced in the article.
