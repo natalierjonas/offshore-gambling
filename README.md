@@ -3,9 +3,9 @@ the incursion of offshore gambling into local news ecosystems, for Bellingcat.
 
 ## 1. dmt-flint-scrape
 
-Scraped keyword “Flint” from Detroit Metro Times. 
+Scraped “Flint Water Crisis” section from Detroit Metro Times. 
 
-Cleaning --> Using pandas I removed all “category” that wasn't “News & Views," because that was where all news coverage of Flint was published. Then, I hand-checked for relevance to Flint Water Crisis and removed any extraneous articles published prior to the crisis began (x2). Then, the data was sorted chronologically and counts were stored as a new dataset.
+Cleaning --> Using pandas I removed all “category” that wasn't “News & Views," because that was where all news coverage of Flint was published. Then, I hand-checked for relevance and removed any extraneous articles published prior to the crisis began (x2). Then, the data was sorted chronologically and counts were stored as a new dataset.
 
 Both "raw" and "clean" datasets are included.
 
